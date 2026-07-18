@@ -1,0 +1,76 @@
+==================== 2026-07-18T20:12:11.539511Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-07-18T20:12:11.539899Z | 3bbce9e8-f911-49be-9883-f68b76f1f6ac ====================
+20:12:11.539955 [info ]: Starting dbt LSP server
+20:12:11.540031 [info ]: Connecting to LSP client on port 8000
+20:12:11.542275 [info ]: Successfully connected to LSP client
+20:12:11.542296 [info ]: Creating LSP service...
+20:12:11.643581 [info ]: Creating LSP server...
+20:12:11.643604 [info ]: Starting LSP server...
+20:12:20.186805 [info ]: Loading ~/.dbt/profiles.yml
+20:12:21.577221 [info ]: Started loading project
+20:12:21.578674 [info ]: Loading ~/.dbt/profiles.yml
+20:12:21.593484 [debug]:    Started loading packages
+20:12:21.598386 [debug]:     Loaded [  0.00s] packages
+20:12:21.601339 [info ]: Finished loading project [  0.02s]
+20:12:21.602403 [info ]: Started parsing
+20:12:21.689184 [debug]: Finished parsing models\example\schema.yml [  0.00s]
+20:12:21.699649 [debug]: Finished parsing models\example\my_first_dbt_model.sql [  0.01s]
+20:12:21.702497 [debug]: Finished parsing models\example\my_second_dbt_model.sql [  0.00s]
+20:12:21.713083 [info ]: Finished parsing [  0.11s]
+20:12:21.714357 [info ]: Cached model count updated: 2 models (estimate)
+20:12:21.714398 [info ]: Cached model count updated: 2 models (accurate)
+20:12:21.714570 [info ]: Started scheduling
+20:12:21.714961 [info ]: Finished scheduling [  0.00s]
+20:12:21.715011 [debug]: Compilation - 0 nodes selected: {}
+20:12:21.715172 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+20:12:21.715238 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+20:12:21.715272 [info ]: Started scheduling
+20:12:21.715435 [info ]: Finished scheduling [  0.00s]
+20:12:21.763554 [debug]: No platform credentials found, skipping remote license
+20:12:21.763932 [debug]: License check failed: Feature not licensed: 'lineage'
+20:12:21.765287 [info ]: Started building task graph
+20:12:21.766012 [info ]: Finished building task graph [  0.00s]
+20:12:21.798497 [info ]: Started scheduling
+20:12:21.798599 [info ]: Finished scheduling [  0.00s]
+20:12:21.801859 [info ]: Cached model count updated: 2 models (accurate)
+20:12:24.228116 [info ]: Started loading project
+20:12:24.229556 [info ]: Loading ~/.dbt/profiles.yml
+20:12:24.313241 [info ]: Cached model count updated: 2 models (estimate)
+20:12:24.313298 [info ]: Cached model count updated: 2 models (accurate)
+20:12:24.313347 [info ]: Started scheduling
+20:12:24.313459 [info ]: Finished scheduling [  0.00s]
+20:12:24.313502 [debug]: Compilation - 2 nodes selected: {"model.my_project.my_first_dbt_model", "model.my_project.my_second_dbt_model"}
+20:12:24.316765 [debug]: License check failed: Feature not licensed: 'lineage'
+20:12:24.317971 [info ]: Started building task graph
+20:12:24.318420 [info ]: Finished building task graph [  0.00s]
+20:12:24.330224 [info ]: Started rendering (2 nodes)
+20:12:24.330377 [info ]: Started model TPCH_SF1.my_second_dbt_model
+20:12:24.330473 [debug]: Started rendering model TPCH_SF1.my_second_dbt_model
+20:12:24.330587 [info ]: Started model TPCH_SF1.my_first_dbt_model
+20:12:24.330613 [debug]: Started rendering model TPCH_SF1.my_first_dbt_model
+20:12:24.330613 [info ]: Finished loading project [  0.10s]
+20:12:24.348814 [debug]: Compiled SQL for node model.my_project.my_first_dbt_model at target\.lsp\compiled\my_project\models\example\my_first_dbt_model.sql
+20:12:24.356234 [debug]: Compiled SQL for node model.my_project.my_second_dbt_model at target\.lsp\compiled\my_project\models\example\my_second_dbt_model.sql
+20:12:24.359049 [debug]: Finished rendering [  0.03s] model TPCH_SF1.my_first_dbt_model [success]
+20:12:24.359202 [info ]: Started analyzing (2 nodes)
+20:12:24.359228 [debug]: Started analyzing model TPCH_SF1.my_first_dbt_model
+20:12:24.362681 [debug]: Finished rendering [  0.03s] model TPCH_SF1.my_second_dbt_model [success]
+20:12:24.362750 [info ]: Finished rendering [  0.03s] (2 nodes, 0 skipped, 0 errors)
+20:12:24.362866 [debug]: Started analyzing model TPCH_SF1.my_second_dbt_model
+20:12:24.381172 [debug]: Finished analyzing [  0.02s] model TPCH_SF1.my_first_dbt_model [success]
+20:12:24.381249 [info ]:  Succeeded [  0.05s] model TPCH_SF1.my_first_dbt_model (table)
+20:12:24.381319 [debug]: Finished analyzing [  0.02s] model TPCH_SF1.my_second_dbt_model [success]
+20:12:24.381341 [info ]: Finished analyzing [  0.02s] (2 nodes, 0 skipped, 0 errors)
+20:12:24.381368 [info ]:  Succeeded [  0.05s] model TPCH_SF1.my_second_dbt_model (view)
+20:12:24.396075 [info ]: Started scheduling
+20:12:24.396198 [info ]: Finished scheduling [  0.00s]
+20:12:24.399266 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-07-18T20:21:16.988739Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-07-18T20:21:16.988928Z | d77264c8-455d-43e1-980a-ae50d4155b7b ====================
+20:21:16.988947 [info ]: Starting dbt LSP server
+20:21:16.988959 [info ]: Connecting to LSP client on port 8000
+20:21:16.991018 [info ]: Successfully connected to LSP client
+20:21:16.991046 [info ]: Creating LSP service...
+20:21:17.070642 [info ]: Creating LSP server...
+20:21:17.070662 [info ]: Starting LSP server...
+20:21:48.976355 [info ]: Loading ~/.dbt/profiles.yml
