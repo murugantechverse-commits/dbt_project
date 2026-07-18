@@ -1,0 +1,192 @@
+[0m13:49:19.520183 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FC8D71D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FC5C13110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FCA10FC50>]}
+
+
+============================== 13:49:19.523814 | 33e19cc6-6dc9-4d97-a0f3-23dd5e85f17b ==============================
+[0m13:49:19.523814 [info ] [MainThread]: Running with dbt=1.11.12
+[0m13:49:19.524463 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Murugan\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Murugan\\dbt\\my_project\\logs'}
+[0m13:49:19.539141 [info ] [MainThread]: dbt version: 1.11.12
+[0m13:49:19.539776 [info ] [MainThread]: python version: 3.13.0
+[0m13:49:19.540350 [info ] [MainThread]: python path: C:\Users\Murugan\dbt\dbt-env\Scripts\python.exe
+[0m13:49:19.540747 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:49:19.892460 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m13:49:19.892846 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m13:49:19.893123 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m13:49:19.953119 [info ] [MainThread]: Using profiles dir at C:\Users\Murugan\.dbt
+[0m13:49:19.953827 [info ] [MainThread]: Using profiles.yml file at C:\Users\Murugan\.dbt\profiles.yml
+[0m13:49:19.954423 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Murugan\dbt\my_project\dbt_project.yml
+[0m13:49:19.955674 [info ] [MainThread]: adapter type: snowflake
+[0m13:49:19.956090 [info ] [MainThread]: adapter version: 1.11.6
+[0m13:49:20.042495 [info ] [MainThread]: Configuration:
+[0m13:49:20.043162 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:49:20.043718 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:49:20.044183 [info ] [MainThread]: Required dependencies:
+[0m13:49:20.044517 [debug] [MainThread]: Executing "git --help"
+[0m13:49:20.083852 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:49:20.084300 [debug] [MainThread]: STDERR: "b''"
+[0m13:49:20.084617 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:49:20.084933 [info ] [MainThread]: Connection:
+[0m13:49:20.085266 [info ] [MainThread]:   account: HGKVYGB-JL38950
+[0m13:49:20.085633 [info ] [MainThread]:   user: MURUGANTECHVERSE0505
+[0m13:49:20.085943 [info ] [MainThread]:   database: SNOWFLAKE_SAMPLE_DATA
+[0m13:49:20.086242 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m13:49:20.086510 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m13:49:20.086793 [info ] [MainThread]:   schema: TPCH_SF1
+[0m13:49:20.087101 [info ] [MainThread]:   authenticator: None
+[0m13:49:20.087459 [info ] [MainThread]:   oauth_client_id: None
+[0m13:49:20.087803 [info ] [MainThread]:   query_tag: None
+[0m13:49:20.088061 [info ] [MainThread]:   client_session_keep_alive: False
+[0m13:49:20.088407 [info ] [MainThread]:   host: None
+[0m13:49:20.088706 [info ] [MainThread]:   port: None
+[0m13:49:20.088967 [info ] [MainThread]:   proxy_host: None
+[0m13:49:20.089406 [info ] [MainThread]:   proxy_port: None
+[0m13:49:20.089785 [info ] [MainThread]:   protocol: None
+[0m13:49:20.090156 [info ] [MainThread]:   connect_retries: 1
+[0m13:49:20.090529 [info ] [MainThread]:   connect_timeout: None
+[0m13:49:20.090875 [info ] [MainThread]:   retry_on_database_errors: False
+[0m13:49:20.091193 [info ] [MainThread]:   retry_all: False
+[0m13:49:20.093430 [info ] [MainThread]:   insecure_mode: False
+[0m13:49:20.093814 [info ] [MainThread]:   reuse_connections: True
+[0m13:49:20.094234 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m13:49:20.094590 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m13:49:20.095189 [info ] [MainThread]: Registered adapter: snowflake=1.11.6
+[0m13:49:20.296210 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m13:49:20.337559 [debug] [MainThread]: Using snowflake connection "debug"
+[0m13:49:20.337901 [debug] [MainThread]: On debug: select 1 as id
+[0m13:49:20.338114 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:49:21.599020 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.261 seconds
+[0m13:49:21.599741 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:49:21.600130 [info ] [MainThread]: [32mAll checks passed![0m
+[0m13:49:21.601438 [debug] [MainThread]: Command `dbt debug` succeeded at 13:49:21.601343 after 2.20 seconds
+[0m13:49:21.601663 [debug] [MainThread]: Connection 'debug' was left open.
+[0m13:49:21.601895 [debug] [MainThread]: On debug: Close
+[0m13:49:21.769900 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FCC4E9350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FCC1DBD10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FCBFEB9B0>]}
+[0m13:49:21.770393 [debug] [MainThread]: Flushing usage events
+[0m13:49:23.386259 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:58:04.093245 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB30CB1D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB2DA93110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB3308BED0>]}
+
+
+============================== 13:58:04.096906 | e70e22ad-8d57-4fa0-89c4-8d46bdc6293b ==============================
+[0m13:58:04.096906 [info ] [MainThread]: Running with dbt=1.11.12
+[0m13:58:04.097506 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Murugan\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Murugan\\dbt\\my_project\\logs'}
+[0m13:58:04.473209 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m13:58:04.473728 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m13:58:04.474101 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m13:58:04.665488 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e70e22ad-8d57-4fa0-89c4-8d46bdc6293b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB3139C3E0>]}
+[0m13:58:04.723193 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e70e22ad-8d57-4fa0-89c4-8d46bdc6293b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB33F567A0>]}
+[0m13:58:04.724419 [info ] [MainThread]: Registered adapter: snowflake=1.11.6
+[0m13:58:04.956136 [debug] [MainThread]: checksum: f368f5348cf42803b94ef7fb8257ecf3bf9a9a16dd9c8c51fe5172f2dbeb457f, vars: {}, profile: , target: , version: 1.11.12
+[0m13:58:04.957152 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m13:58:04.957693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'e70e22ad-8d57-4fa0-89c4-8d46bdc6293b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB33F98C50>]}
+[0m13:58:07.249929 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e70e22ad-8d57-4fa0-89c4-8d46bdc6293b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB31E05A90>]}
+[0m13:58:07.316702 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Murugan\dbt\my_project\target\manifest.json
+[0m13:58:07.319451 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Murugan\dbt\my_project\target\semantic_manifest.json
+[0m13:58:07.332173 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e70e22ad-8d57-4fa0-89c4-8d46bdc6293b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB348017F0>]}
+[0m13:58:07.332631 [info ] [MainThread]: Found 2 models, 4 data tests, 537 macros
+[0m13:58:07.333122 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e70e22ad-8d57-4fa0-89c4-8d46bdc6293b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB3447ED00>]}
+[0m13:58:07.334608 [info ] [MainThread]: 
+[0m13:58:07.335160 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m13:58:07.335588 [info ] [MainThread]: 
+[0m13:58:07.336221 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m13:58:07.339722 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_SAMPLE_DATA'
+[0m13:58:07.391131 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_SAMPLE_DATA"
+[0m13:58:07.391489 [debug] [ThreadPool]: On list_SNOWFLAKE_SAMPLE_DATA: show terse schemas in database SNOWFLAKE_SAMPLE_DATA
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.12", "profile_name": "my_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_SAMPLE_DATA"} */
+[0m13:58:07.391714 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:58:08.320916 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 0.929 seconds
+[0m13:58:08.322878 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SNOWFLAKE_SAMPLE_DATA_TPCH_SF1'
+[0m13:58:08.331554 [debug] [ThreadPool]: Using snowflake connection "list_SNOWFLAKE_SAMPLE_DATA_TPCH_SF1"
+[0m13:58:08.331839 [debug] [ThreadPool]: On list_SNOWFLAKE_SAMPLE_DATA_TPCH_SF1: show objects in SNOWFLAKE_SAMPLE_DATA.TPCH_SF1
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.12", "profile_name": "my_project", "target_name": "dev", "connection_name": "list_SNOWFLAKE_SAMPLE_DATA_TPCH_SF1"} */;
+[0m13:58:08.332044 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:58:09.010295 [debug] [ThreadPool]: SQL status: SUCCESS 8 in 0.678 seconds
+[0m13:58:09.014671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e70e22ad-8d57-4fa0-89c4-8d46bdc6293b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB34830050>]}
+[0m13:58:09.037656 [debug] [Thread-2 (]: Began running node model.my_project.my_first_dbt_model
+[0m13:58:09.038109 [info ] [Thread-2 (]: 1 of 2 START sql table model TPCH_SF1.my_first_dbt_model ....................... [RUN]
+[0m13:58:09.038768 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.my_project.my_first_dbt_model'
+[0m13:58:09.039050 [debug] [Thread-2 (]: Began compiling node model.my_project.my_first_dbt_model
+[0m13:58:09.046063 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_project.my_first_dbt_model"
+[0m13:58:09.047863 [debug] [Thread-2 (]: Began executing node model.my_project.my_first_dbt_model
+[0m13:58:09.071851 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_project.my_first_dbt_model"
+[0m13:58:09.073908 [debug] [Thread-2 (]: Using snowflake connection "model.my_project.my_first_dbt_model"
+[0m13:58:09.074245 [debug] [Thread-2 (]: On model.my_project.my_first_dbt_model: create or replace transient table SNOWFLAKE_SAMPLE_DATA.TPCH_SF1.my_first_dbt_model
+    
+    
+    
+    as (/*
+    Welcome to your first dbt model!
+    Did you know that you can also configure models directly within SQL files?
+    This will override configurations stated in dbt_project.yml
+
+    Try changing "table" to "view" below
+*/
+
+
+
+with source_data as (
+
+    select 1 as id
+    union all
+    select null as id
+
+)
+
+select *
+from source_data
+
+/*
+    Uncomment the line below to remove records with null `id` values
+*/
+
+-- where id is not null
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.12", "profile_name": "my_project", "target_name": "dev", "node_id": "model.my_project.my_first_dbt_model"} */;
+[0m13:58:09.074544 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m13:58:09.621777 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c5b2fc-3202-f0ef-0017-9386000450e2
+[0m13:58:09.622125 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 003540 (42501): SQL execution error: Creating table on shared database 'SNOWFLAKE_SAMPLE_DATA' is not allowed.
+[0m13:58:09.628004 [debug] [Thread-2 (]: Database Error in model my_first_dbt_model (models\example\my_first_dbt_model.sql)
+  003540 (42501): SQL execution error: Creating table on shared database 'SNOWFLAKE_SAMPLE_DATA' is not allowed.
+  compiled code at target\run\my_project\models\example\my_first_dbt_model.sql
+[0m13:58:09.629803 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e70e22ad-8d57-4fa0-89c4-8d46bdc6293b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB362ED4F0>]}
+[0m13:58:09.630306 [error] [Thread-2 (]: 1 of 2 ERROR creating sql table model TPCH_SF1.my_first_dbt_model .............. [[31mERROR[0m in 0.59s]
+[0m13:58:09.630953 [debug] [Thread-2 (]: Finished running node model.my_project.my_first_dbt_model
+[0m13:58:09.631418 [debug] [Thread-5 (]: Marking all children of 'model.my_project.my_first_dbt_model' to be skipped because of status 'error'.  Reason: Database Error in model my_first_dbt_model (models\example\my_first_dbt_model.sql)
+  003540 (42501): SQL execution error: Creating table on shared database 'SNOWFLAKE_SAMPLE_DATA' is not allowed.
+  compiled code at target\run\my_project\models\example\my_first_dbt_model.sql.
+[0m13:58:09.632471 [debug] [Thread-2 (]: Began running node model.my_project.my_second_dbt_model
+[0m13:58:09.632813 [info ] [Thread-2 (]: 2 of 2 SKIP relation TPCH_SF1.my_second_dbt_model .............................. [[33mSKIP[0m]
+[0m13:58:09.633433 [debug] [Thread-2 (]: Finished running node model.my_project.my_second_dbt_model
+[0m13:58:09.634498 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:58:09.634722 [debug] [MainThread]: Connection 'list_SNOWFLAKE_SAMPLE_DATA' was left open.
+[0m13:58:09.634929 [debug] [MainThread]: On list_SNOWFLAKE_SAMPLE_DATA: Close
+[0m13:58:09.835648 [debug] [MainThread]: Connection 'list_SNOWFLAKE_SAMPLE_DATA_TPCH_SF1' was left open.
+[0m13:58:09.836096 [debug] [MainThread]: On list_SNOWFLAKE_SAMPLE_DATA_TPCH_SF1: Close
+[0m13:58:09.996554 [debug] [MainThread]: Connection 'model.my_project.my_first_dbt_model' was left open.
+[0m13:58:09.997037 [debug] [MainThread]: On model.my_project.my_first_dbt_model: Close
+[0m13:58:10.169952 [info ] [MainThread]: 
+[0m13:58:10.170560 [info ] [MainThread]: Finished running 1 table model, 1 view model in 0 hours 0 minutes and 2.83 seconds (2.83s).
+[0m13:58:10.171621 [debug] [MainThread]: Command end result
+[0m13:58:10.198826 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Murugan\dbt\my_project\target\manifest.json
+[0m13:58:10.200927 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Murugan\dbt\my_project\target\semantic_manifest.json
+[0m13:58:10.206073 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Murugan\dbt\my_project\target\run_results.json
+[0m13:58:10.206443 [info ] [MainThread]: 
+[0m13:58:10.207100 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m13:58:10.207656 [info ] [MainThread]: 
+[0m13:58:10.208140 [error] [MainThread]: [31mFailure in model my_first_dbt_model (models\example\my_first_dbt_model.sql)[0m
+[0m13:58:10.208505 [error] [MainThread]:   Database Error in model my_first_dbt_model (models\example\my_first_dbt_model.sql)
+  003540 (42501): SQL execution error: Creating table on shared database 'SNOWFLAKE_SAMPLE_DATA' is not allowed.
+  compiled code at target\run\my_project\models\example\my_first_dbt_model.sql
+[0m13:58:10.208826 [info ] [MainThread]: 
+[0m13:58:10.209243 [info ] [MainThread]:   compiled code at target\compiled\my_project\models\example\my_first_dbt_model.sql
+[0m13:58:10.209613 [info ] [MainThread]: 
+[0m13:58:10.210019 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=1 NO-OP=0 TOTAL=2
+[0m13:58:10.210801 [debug] [MainThread]: Command `dbt run` failed at 13:58:10.210654 after 6.24 seconds
+[0m13:58:10.211160 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB347EF2F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB348D0440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB3646B6D0>]}
+[0m13:58:10.211460 [debug] [MainThread]: Flushing usage events
+[0m13:58:11.585447 [debug] [MainThread]: An error was encountered while trying to flush usage events
